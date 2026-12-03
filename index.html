@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple task manager built with HTML, CSS and JavaScript modules.">
+  <title>TaskFlow — To-Do App</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="TaskFlow home">
+        <span class="brand-mark">✓</span>
+        <span>TaskFlow</span>
+      </a>
+      <span class="topbar-note">A little progress every day</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">YOUR PERSONAL TASK MANAGER</p>
+      <h1>Make room for<br><span>what matters.</span></h1>
+      <p class="hero-copy">Keep your day clear, focused, and moving forward.</p>
+    </section>
+
+    <section class="task-panel" aria-labelledby="tasks-heading">
+      <div class="panel-heading">
+        <div>
+          <p class="section-kicker">YOUR LIST</p>
+          <h2 id="tasks-heading">Today’s tasks</h2>
+        </div>
+        <p id="task-count" class="task-count" aria-live="polite">Loading tasks...</p>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">New task</label>
+        <input id="task-input" type="text" placeholder="What needs to be done?" maxlength="120" autocomplete="off">
+        <button type="submit" class="add-button"><span aria-hidden="true">+</span> Add task</button>
+      </form>
+      <p id="form-message" class="form-message" role="alert"></p>
+
+      <div id="task-status" class="status-message" role="status">Loading your tasks...</div>
+      <ul id="task-list" class="task-list" aria-label="Task list"></ul>
+      <p class="panel-footnote"><span class="footnote-dot"></span> Your changes stay here until you refresh the page.</p>
+    </section>
+
+    <footer class="footer">Built with HTML, CSS &amp; JavaScript <span>•</span> CSE-2340</footer>
+  </main>
+</body>
+</html>
